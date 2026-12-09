@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class topdown : MonoBehaviour
+public class BoatController : MonoBehaviour
 {
     public Rigidbody2D body;
     public SpriteRenderer spriteRenderer;
